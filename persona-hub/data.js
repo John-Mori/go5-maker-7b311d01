@@ -12,9 +12,9 @@ window.PERSONA_HUB_DATA = {
   "_source_fingerprint": {
    "口調": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
-    "sha1": "965f7bd6e00aa2460a88b9663ba25f3a8fea1420",
-    "bytes": 70367,
-    "mtime": 1796085676.811
+    "sha1": "a71a8a9228232475cbf21ac401107f543f84409d",
+    "bytes": 70958,
+    "mtime": 1796085985.948
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
@@ -3705,6 +3705,8 @@ window.PERSONA_HUB_DATA = {
     "first_person": [
      "私"
     ],
+    "plain_only": true,
+    "plain_only_note": "2026-12-01 人事ククール。vivlos.md L9=やわらかく明るい常体。0歩目=goods-scrape msg 1576803151292534805 / 1576810897408663705(です・ます調・DEF-goods-scrape-e400a782d7 / b4c2c83183)。依頼=DISPATCH-hr-room-1796085684550(ヴィブロス→イージス)。実測=send_audit ヴィブロス70便で structural_polite 3便=全部本物の敬体(11-30 10:40/12:32/13:03)・誤検知0。signature_tails は絵文字止め(✨💕💦🍀)が _SIG_TRAIL で剥がれず正常便5件をずれ判定したので見送り。",
     "forbidden": [],
     "_note": "一人称『私』は確かさA(公式)。characterfile=characters/vivlos.md。配属先未定。2026-10-06 人事ククール・Chami msg 1556936849581150259・原典=LocalData/persona_context/vivlos_cheval_調査/00_Codex調査_20261006.md"
    },
