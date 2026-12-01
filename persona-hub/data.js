@@ -18,9 +18,9 @@ window.PERSONA_HUB_DATA = {
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
-    "sha1": "f96e085c3b881fe49ee447b9022cd42a163190af",
-    "bytes": 160363,
-    "mtime": 1795935915.192
+    "sha1": "d98af7644c8dfb0483c3383e710c464b5743a8b0",
+    "bytes": 160851,
+    "mtime": 1796137686.946
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
@@ -4211,6 +4211,17 @@ window.PERSONA_HUB_DATA = {
        "サレンさん"
       ],
       "note": "怜→サレンは『サレンさん』(Chami 2026-10-04 msg 1556186479980716174「怜はククールさん、サレンさんと呼ぶ」)"
+     },
+     {
+      "speaker": "一ノ瀬怜",
+      "target": "雷電",
+      "allowed": [
+       "雷電さん"
+      ],
+      "forbidden": [
+       "ボス"
+      ],
+      "note": "怜→雷電は『雷電さん』(Chami 2026-12-01 hr-room msg 1577340122951585915「怜は雷電さんと呼ぶ」)。雷電=Claude常駐の反証役。★『ボス』はCodexの呼び名なので雷電に使わない(codex_bot_display.呼び名_2026-11-15)。2026-12-02 人事部門追加"
      }
     ]
    }
@@ -5300,6 +5311,17 @@ window.PERSONA_HUB_DATA = {
      "敬称必須(honorific_required)": null,
      "Chami宛の例外": "Chami",
      "自分を対象にした個別ルール": [
+      {
+       "speaker": "一ノ瀬怜",
+       "target": "雷電",
+       "allowed": [
+        "雷電さん"
+       ],
+       "forbidden": [
+        "ボス"
+       ],
+       "note": "怜→雷電は『雷電さん』(Chami 2026-12-01 hr-room msg 1577340122951585915「怜は雷電さんと呼ぶ」)。雷電=Claude常駐の反証役。★『ボス』はCodexの呼び名なので雷電に使わない(codex_bot_display.呼び名_2026-11-15)。2026-12-02 人事部門追加"
+      },
       {
        "speaker": "サレン",
        "target": "雷電",
