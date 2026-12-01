@@ -12,9 +12,9 @@ window.PERSONA_HUB_DATA = {
   "_source_fingerprint": {
    "口調": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
-    "sha1": "2c09b87cdc8237e3e40986de5a1ffb18ff2705d6",
-    "bytes": 69424,
-    "mtime": 1795998966.905
+    "sha1": "965f7bd6e00aa2460a88b9663ba25f3a8fea1420",
+    "bytes": 70367,
+    "mtime": 1796085676.811
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
@@ -50,6 +50,21 @@ window.PERSONA_HUB_DATA = {
    },
    "口調": {
     "plain_only": true,
+    "signature_tails": [
+     "よ",
+     "わ",
+     "わね",
+     "ね",
+     "の"
+    ],
+    "signature_tails_note": "asuna.md L14「言い切り(辞書形・だ/である止め)をそのまま置かない=よ/わ/わね/ね/の でやわらげる」(Chami 2026-08-18)。0歩目= 改善提案部門 msg 1576772671864307864(11-30 10:31・tone_rewrite が敬体を裸の常体「2件だ。」へ書き直して採用)。人事部門 2026-12-01・イージス研究室デブライネ依頼 DISPATCH-hr-room-1796085594644(器= commit 3fff02b)。実測= アスナ実便13本中、判定対象12本で指紋なし0本(FP0)",
+    "forbidden_re": [
+     {
+      "name": "裸のだ止め(文末)",
+      "pattern": "だ(?=[。！!\n]|$)",
+      "note": "文末の「だ。」をやわらげずに置いた形(例 2件だ。/未着手だ。)。警告のみ=置換しない。実測= アスナ実便13本中1本だけ当たり、それが0歩目の msg 1576772671864307864(FP0)。人事部門 2026-12-01"
+     }
+    ],
     "plain_only_note": "Chami 2026-11-23 改善提案部門 msg 1574226132398645423「アスナ、敬語いらんよ」=敬体へ倒れた便をtone_gateで拾う",
     "first_person": [
      "私",
