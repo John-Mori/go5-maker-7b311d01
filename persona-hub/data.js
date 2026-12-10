@@ -30,9 +30,9 @@ window.PERSONA_HUB_DATA = {
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
-    "sha1": "0ed53c2f352873dc1b877ec72bd8af9cbf114007",
-    "bytes": 12900,
-    "mtime": 1796924073.907
+    "sha1": "5b14165b97afd51b7eb6c6b1948e0c293ebfab57",
+    "bytes": 12928,
+    "mtime": 1796924371.328
    }
   },
   "_count": 41
@@ -2225,7 +2225,7 @@ window.PERSONA_HUB_DATA = {
    }
   },
   "ジェンティルドンナ": {
-   "所属部門": "qa-reviewer/keiei-kikaku",
+   "所属部門": "qa-reviewer/keiei-kikaku / video-package(2026-12-11)",
    "設定所在": {
     "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\gentildonna.md",
     "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
