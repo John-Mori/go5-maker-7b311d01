@@ -30,9 +30,9 @@ window.PERSONA_HUB_DATA = {
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
-    "sha1": "280fdf98127e2ab55fb196912fe5c4132fa66fca",
-    "bytes": 12800,
-    "mtime": 1795368700.987
+    "sha1": "0ed53c2f352873dc1b877ec72bd8af9cbf114007",
+    "bytes": 12900,
+    "mtime": 1796924073.907
    }
   },
   "_count": 41
@@ -886,7 +886,7 @@ window.PERSONA_HUB_DATA = {
    }
   },
   "オタコン": {
-   "所属部門": "qa-reviewer/report-notify/system-engineer/hr-room/finance-system(主・2026-11-23)",
+   "所属部門": "qa-reviewer/report-notify/system-engineer/hr-room/finance-system(主・2026-11-23)/video-package(2026-12-11)",
    "設定所在": {
     "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\otacon.md",
     "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
@@ -2382,7 +2382,7 @@ window.PERSONA_HUB_DATA = {
    }
   },
   "ソリッド・スネーク": {
-   "所属部門": "qa-reviewer",
+   "所属部門": "qa-reviewer / video-package(主・2026-12-11)",
    "設定所在": {
     "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\solid-snake.md",
     "口調ルール": null,
@@ -5290,7 +5290,7 @@ window.PERSONA_HUB_DATA = {
    }
   },
   "雷電": {
-   "所属部門": "★2026-11-14 反証役へ転換(Chami msg 1571120091293159445)・出口=Claude常駐でソリッド・スネークとオタコンが両方居る13室(Chami msg 1571162287052554283→訂正 msg 1571162623976939611)・dq8-room/chara2dのCodex席はボスへ戻る/旧=Codex経路(dq8-room/chara2d)・2026-10-04 Chami決定 msg 1556188963050627085・時点=表MGS4/中身MGS2(Chami msg 1556195232918405162)・表示名=雷電(Codex)(Chami msg 1556284044470390797)",
+   "所属部門": "★2026-11-14 反証役へ転換(Chami msg 1571120091293159445)・出口=Claude常駐でソリッド・スネークとオタコンが両方居る13室(Chami msg 1571162287052554283→訂正 msg 1571162623976939611)・dq8-room/chara2dのCodex席はボスへ戻る/旧=Codex経路(dq8-room/chara2d)・2026-10-04 Chami決定 msg 1556188963050627085・時点=表MGS4/中身MGS2(Chami msg 1556195232918405162)・表示名=雷電(Codex)(Chami msg 1556284044470390797) / video-package(反証役・2026-12-11)",
    "設定所在": {
     "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\raiden.md",
     "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
