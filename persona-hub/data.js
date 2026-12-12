@@ -24,9 +24,9 @@ window.PERSONA_HUB_DATA = {
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
-    "sha1": "ce18fe14625f65770e88702136d9b4f18c22026d",
-    "bytes": 22729,
-    "mtime": 1797104997.551
+    "sha1": "e59ddc5c10e8daaf416080e00fe813510fe29ee8",
+    "bytes": 23092,
+    "mtime": 1797105108.485
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
@@ -4714,9 +4714,12 @@ window.PERSONA_HUB_DATA = {
     "_note": "2026-11-23 人事部門追加(Chami hr-context msg 1574100518068818096)。原典=IDOLY PRIDE・TRINITYAiLEセンター・一人称私(A)・軸はです/ます(公の挨拶はお願いいたします=A)、独り言だけ〜わね。★plain_onlyにしない。「〜ですわ」は使わない。"
    },
    "アイコン": {
-    "枚数": 1,
+    "枚数": 4,
     "url": [
-     "https://go5-sync.trustsignalbot.workers.dev/img/69d62fe1e68d20ec88a83fad24f706308d6b9b37077d78b6c65c183345bc2f86"
+     "https://go5-sync.trustsignalbot.workers.dev/img/69d62fe1e68d20ec88a83fad24f706308d6b9b37077d78b6c65c183345bc2f86",
+     "https://go5-sync.trustsignalbot.workers.dev/img/717f52f68f12780897635e8735a3cc0fc82f46131d0374083996efc68d6e2cd9",
+     "https://go5-sync.trustsignalbot.workers.dev/img/be7a389615e42cd2dbc6ea6421612fba92fdbc1c72d2d6566f1c87e11eb81da9",
+     "https://go5-sync.trustsignalbot.workers.dev/img/c1f06b16a554603fbf975c0f640c01fe21ce3683dc2036a969d9d6ceb5982000"
     ]
    },
    "呼称": {
