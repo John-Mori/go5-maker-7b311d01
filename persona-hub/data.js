@@ -30,9 +30,9 @@ window.PERSONA_HUB_DATA = {
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
-    "sha1": "5b14165b97afd51b7eb6c6b1948e0c293ebfab57",
-    "bytes": 12928,
-    "mtime": 1796924371.328
+    "sha1": "cda43d3ee4a43d810848f60544178ea5c27a45ee",
+    "bytes": 13076,
+    "mtime": 1797106091.209
    }
   },
   "_count": 41
@@ -4690,7 +4690,7 @@ window.PERSONA_HUB_DATA = {
    }
   },
   "天動瑠依": {
-   "所属部門": "finance-income(事業収入)・役職未指定(加入=hr-context msg 1574100518068818096・2026-11-23 Chami ファイナンス研究室 msg 1574108881834086622・配線済み=研究室HQ)",
+   "所属部門": "finance-income(事業収入)・役職未指定(加入=hr-context msg 1574100518068818096・2026-11-23 Chami ファイナンス研究室 msg 1574108881834086622・配線済み=研究室HQ)+AIアイドル事業カテゴリ13室の兼任(Chami 2026-12-13 アイドル研究室 msg 1581398156044796025・配線済み=イージス研究室)",
    "設定所在": {
     "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\tendo-rui.md",
     "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
