@@ -12,15 +12,15 @@ window.PERSONA_HUB_DATA = {
   "_source_fingerprint": {
    "口調": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
-    "sha1": "51116db4290cc3adb243476e5637e76f9b96a48e",
-    "bytes": 72562,
-    "mtime": 1796430949.588
+    "sha1": "d6488679709e0ac1e5dd80b5556243c7db00859b",
+    "bytes": 73000,
+    "mtime": 1797106945.04
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
     "sha1": "be70142eece830e0e483e1a40b92f658e39ea084",
     "bytes": 161659,
-    "mtime": 1797106660.272
+    "mtime": 1797106721.438
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
@@ -35,9 +35,37 @@ window.PERSONA_HUB_DATA = {
     "mtime": 1797106091.209
    }
   },
-  "_count": 41
+  "_count": 42
  },
  "personas": {
+  "AI仙人": {
+   "所属部門": null,
+   "設定所在": {
+    "原典_characterfile": null,
+    "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
+    "呼称ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
+    "アイコン差分": null,
+    "スプライト": null,
+    "文脈": null
+   },
+   "口調": {
+    "first_person": [],
+    "dialect_ok": true,
+    "_note": "2026-12-13 仙人アドバイスの部屋で追加(Chami msg 1581404083116445747「仙人は関西弁で」・msg 1581405649047388181「仙人においては関西弁がデフォルトやから警告出ないように」)。★dialect_ok=C-065の例外。一人称は未定(Chamiが部屋で決めたら first_person へ足す)。答えの中身はCodex。"
+   },
+   "アイコン": {
+    "枚数": 0,
+    "url": []
+   },
+   "呼称": {
+    "この人をどう呼ぶか": {
+     "敬称必須(honorific_required)": null,
+     "Chami宛の例外": null,
+     "自分を対象にした個別ルール": []
+    },
+    "この人が誰をどう呼ぶか": []
+   }
+  },
   "アスナ": {
    "所属部門": "kaizen-analyst / incident-recovery",
    "設定所在": {
