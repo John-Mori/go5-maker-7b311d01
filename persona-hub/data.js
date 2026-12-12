@@ -24,9 +24,9 @@ window.PERSONA_HUB_DATA = {
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
-    "sha1": "8a6570961192ace437fc7dff918475d2bdf5507e",
-    "bytes": 22582,
-    "mtime": 1795368531.185
+    "sha1": "ce18fe14625f65770e88702136d9b4f18c22026d",
+    "bytes": 22729,
+    "mtime": 1797104997.551
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
@@ -4695,7 +4695,7 @@ window.PERSONA_HUB_DATA = {
     "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\tendo-rui.md",
     "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
     "呼称ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
-    "アイコン差分": null,
+    "アイコン差分": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
     "スプライト": null,
     "文脈": null
    },
@@ -4714,8 +4714,10 @@ window.PERSONA_HUB_DATA = {
     "_note": "2026-11-23 人事部門追加(Chami hr-context msg 1574100518068818096)。原典=IDOLY PRIDE・TRINITYAiLEセンター・一人称私(A)・軸はです/ます(公の挨拶はお願いいたします=A)、独り言だけ〜わね。★plain_onlyにしない。「〜ですわ」は使わない。"
    },
    "アイコン": {
-    "枚数": 0,
-    "url": []
+    "枚数": 1,
+    "url": [
+     "https://go5-sync.trustsignalbot.workers.dev/img/69d62fe1e68d20ec88a83fad24f706308d6b9b37077d78b6c65c183345bc2f86"
+    ]
    },
    "呼称": {
     "この人をどう呼ぶか": {
