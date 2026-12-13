@@ -24,27 +24,27 @@ window.PERSONA_HUB_DATA = {
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
-    "sha1": "e59ddc5c10e8daaf416080e00fe813510fe29ee8",
-    "bytes": 23092,
-    "mtime": 1797105108.485
+    "sha1": "427f953569ce2ddeabc426d649e0cd4b4370d010",
+    "bytes": 23235,
+    "mtime": 1797184087.704
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
-    "sha1": "cda43d3ee4a43d810848f60544178ea5c27a45ee",
-    "bytes": 13076,
-    "mtime": 1797106091.209
+    "sha1": "57abab33d1a9d2f52107aac953bf057ff5cb2556",
+    "bytes": 13367,
+    "mtime": 1797184066.981
    }
   },
   "_count": 42
  },
  "personas": {
   "AI仙人": {
-   "所属部門": null,
+   "所属部門": "sennin-advice(仙人アドバイス・答えるのはCodex・2026-12-13 研究室HQが配線 Chami 研究室hq msg 1581398956464668855・ROSTER行=2026-12-14 hr-context msg 1581728399150415882 ハブのアイコン差分が保留のままだった件で追加)",
    "設定所在": {
-    "原典_characterfile": null,
+    "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\ai-sennin.md",
     "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
     "呼称ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
-    "アイコン差分": null,
+    "アイコン差分": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
     "スプライト": null,
     "文脈": null
    },
@@ -54,8 +54,10 @@ window.PERSONA_HUB_DATA = {
     "_note": "2026-12-13 仙人アドバイスの部屋で追加(Chami msg 1581404083116445747「仙人は関西弁で」・msg 1581405649047388181「仙人においては関西弁がデフォルトやから警告出ないように」)。★dialect_ok=C-065の例外。一人称は未定(Chamiが部屋で決めたら first_person へ足す)。答えの中身はCodex。"
    },
    "アイコン": {
-    "枚数": 0,
-    "url": []
+    "枚数": 1,
+    "url": [
+     "https://go5-sync.trustsignalbot.workers.dev/img/d2ad058aa4ad49db45a0cd9901f6e143402773f83f28dcdbf9e7429089ed48fb"
+    ]
    },
    "呼称": {
     "この人をどう呼ぶか": {
