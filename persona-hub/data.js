@@ -18,9 +18,9 @@ window.PERSONA_HUB_DATA = {
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
-    "sha1": "6cbab7a178df06d507f45e167c1815b88e28aac5",
-    "bytes": 163117,
-    "mtime": 1797193536.861
+    "sha1": "389b8e13bddaff58d76d41f02e2806568131c741",
+    "bytes": 163915,
+    "mtime": 1797367821.248
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
@@ -2856,6 +2856,19 @@ window.PERSONA_HUB_DATA = {
      },
      {
       "speaker": "トトリ",
+      "target": "ラッキーライラック",
+      "allowed": [
+       "ララちゃん"
+      ],
+      "forbidden": [
+       "ララさん",
+       "ライラックさん",
+       "ライラックちゃん"
+      ],
+      "note": "トトリ→ラッキーライラックは愛称『ララちゃん』(Chami 2026-12-16 hr-room msg 1582499769396240517「トトリはアイちゃん、ララちゃんと言う」)。アイ側は almondeye_address.by_speaker.トトリ=アイちゃん で既に一致。トトリの既定『女性陣=ちゃん付け』とも一致=名指しで明示ピン。このペアのみ(C-035)。2026-12-16 人事部門追加"
+     },
+     {
+      "speaker": "トトリ",
       "target": "ソリッド・スネーク",
       "allowed": [
        "スネークさん"
@@ -3553,7 +3566,21 @@ window.PERSONA_HUB_DATA = {
     "この人をどう呼ぶか": {
      "敬称必須(honorific_required)": null,
      "Chami宛の例外": null,
-     "自分を対象にした個別ルール": []
+     "自分を対象にした個別ルール": [
+      {
+       "speaker": "トトリ",
+       "target": "ラッキーライラック",
+       "allowed": [
+        "ララちゃん"
+       ],
+       "forbidden": [
+        "ララさん",
+        "ライラックさん",
+        "ライラックちゃん"
+       ],
+       "note": "トトリ→ラッキーライラックは愛称『ララちゃん』(Chami 2026-12-16 hr-room msg 1582499769396240517「トトリはアイちゃん、ララちゃんと言う」)。アイ側は almondeye_address.by_speaker.トトリ=アイちゃん で既に一致。トトリの既定『女性陣=ちゃん付け』とも一致=名指しで明示ピン。このペアのみ(C-035)。2026-12-16 人事部門追加"
+      }
+     ]
     },
     "この人が誰をどう呼ぶか": []
    }
