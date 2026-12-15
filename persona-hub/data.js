@@ -12,9 +12,9 @@ window.PERSONA_HUB_DATA = {
   "_source_fingerprint": {
    "口調": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
-    "sha1": "d6488679709e0ac1e5dd80b5556243c7db00859b",
-    "bytes": 73000,
-    "mtime": 1797106945.04
+    "sha1": "7cbe15cf60a3751fb63f139a0d5d08d7efb6b98a",
+    "bytes": 73046,
+    "mtime": 1797365188.494
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
@@ -49,9 +49,11 @@ window.PERSONA_HUB_DATA = {
     "文脈": null
    },
    "口調": {
-    "first_person": [],
+    "first_person": [
+     "俺"
+    ],
     "dialect_ok": true,
-    "_note": "2026-12-13 仙人アドバイスの部屋で追加(Chami msg 1581404083116445747「仙人は関西弁で」・msg 1581405649047388181「仙人においては関西弁がデフォルトやから警告出ないように」)。★dialect_ok=C-065の例外。一人称は未定(Chamiが部屋で決めたら first_person へ足す)。答えの中身はCodex。"
+    "_note": "2026-12-13 仙人アドバイスの部屋で追加(Chami msg 1581404083116445747「仙人は関西弁で」・msg 1581405649047388181「仙人においては関西弁がデフォルトやから警告出ないように」)。★dialect_ok=C-065の例外。一人称=俺(Chami 2026-12-16 人事部門 msg 1582488373887504385「仙人の一人称は俺で。」)。答えの中身はCodex。"
    },
    "アイコン": {
     "枚数": 1,
