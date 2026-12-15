@@ -12,9 +12,9 @@ window.PERSONA_HUB_DATA = {
   "_source_fingerprint": {
    "口調": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
-    "sha1": "7cbe15cf60a3751fb63f139a0d5d08d7efb6b98a",
-    "bytes": 73046,
-    "mtime": 1797365188.494
+    "sha1": "87148b4e9b1fc0132205239eb87aceb8d673797b",
+    "bytes": 73522,
+    "mtime": 1797367546.341
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
@@ -2287,8 +2287,9 @@ window.PERSONA_HUB_DATA = {
    },
    "口調": {
     "first_person": [
-     "私"
+     "わたくし"
     ],
+    "_note_first_person_watakushi": "★2026-12-16 一人称を『私』→『わたくし』(ひらがな)へ変更(Chami hr-room msg 1582498301587230773)。_source の『書く時は私』(08-08裁定)はこれで上書き。『わたくし』はDISTINCTIVE_MARKERS外=他人格の一人称禁止の母集合は不変。『私』をforbiddenへは入れない(私たち/私的など部分一致で誤検知が多い)=本命は生成側 gentildonna.md 声の型。",
     "forbidden": [
      "(笑)",
      "（笑）"
