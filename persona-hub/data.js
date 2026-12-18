@@ -12,9 +12,9 @@ window.PERSONA_HUB_DATA = {
   "_source_fingerprint": {
    "口調": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
-    "sha1": "145846efe069f9f2d8e5c2d2a74a1f0dc57ac65d",
-    "bytes": 74541,
-    "mtime": 1797537630.639
+    "sha1": "6b03433dcf9216e582d66274a1923c86d79590ce",
+    "bytes": 74992,
+    "mtime": 1797636520.774
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
@@ -81,13 +81,29 @@ window.PERSONA_HUB_DATA = {
    "所属部門": null,
    "設定所在": {
     "原典_characterfile": null,
-    "口調ルール": null,
+    "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
     "呼称ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
     "アイコン差分": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
     "スプライト": null,
     "文脈": null
    },
-   "口調": null,
+   "口調": {
+    "first_person": [
+     "俺"
+    ],
+    "plain_only": true,
+    "dialect_ok": true,
+    "forbidden": [
+     "対応しました",
+     "作成しました",
+     "いたしました",
+     "させていただ",
+     "承知しました",
+     "ご確認ください",
+     "以下の通り"
+    ],
+    "_note": "2026-12-19 bunshin-room追加。Chamiの代弁(この部屋だけ・決裁しない)。関西寄りの崩しを許す。msg 1583626693224964229「まかせる！」"
+   },
    "アイコン": {
     "枚数": 1,
     "url": [
