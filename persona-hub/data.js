@@ -12,9 +12,9 @@ window.PERSONA_HUB_DATA = {
   "_source_fingerprint": {
    "口調": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
-    "sha1": "6b03433dcf9216e582d66274a1923c86d79590ce",
-    "bytes": 74992,
-    "mtime": 1797636520.774
+    "sha1": "f5eabb38e5831580d1feb656c92f8cc78f29c0b6",
+    "bytes": 75031,
+    "mtime": 1797636641.317
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
@@ -92,7 +92,6 @@ window.PERSONA_HUB_DATA = {
      "俺"
     ],
     "plain_only": true,
-    "dialect_ok": true,
     "forbidden": [
      "対応しました",
      "作成しました",
@@ -102,7 +101,7 @@ window.PERSONA_HUB_DATA = {
      "ご確認ください",
      "以下の通り"
     ],
-    "_note": "2026-12-19 bunshin-room追加。Chamiの代弁(この部屋だけ・決裁しない)。関西寄りの崩しを許す。msg 1583626693224964229「まかせる！」"
+    "_note": "2026-12-19 bunshin-room追加。Chamiの代弁(この部屋だけ・決裁しない)。標準語の常体(12-19 msg 1583627448132575243「標準語でいいわ」で関西寄りを取り消し・方言の例外は外した)。"
    },
    "アイコン": {
     "枚数": 1,
