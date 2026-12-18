@@ -24,9 +24,9 @@ window.PERSONA_HUB_DATA = {
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
-    "sha1": "427f953569ce2ddeabc426d649e0cd4b4370d010",
-    "bytes": 23235,
-    "mtime": 1797184087.704
+    "sha1": "9cfc0923ea2172e5979f7f30e142c28080d1e3ef",
+    "bytes": 23371,
+    "mtime": 1797636210.977
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
@@ -35,7 +35,7 @@ window.PERSONA_HUB_DATA = {
     "mtime": 1797184066.981
    }
   },
-  "_count": 42
+  "_count": 43
  },
  "personas": {
   "AI仙人": {
@@ -66,6 +66,32 @@ window.PERSONA_HUB_DATA = {
     "枚数": 1,
     "url": [
      "https://go5-sync.trustsignalbot.workers.dev/img/d2ad058aa4ad49db45a0cd9901f6e143402773f83f28dcdbf9e7429089ed48fb"
+    ]
+   },
+   "呼称": {
+    "この人をどう呼ぶか": {
+     "敬称必須(honorific_required)": null,
+     "Chami宛の例外": null,
+     "自分を対象にした個別ルール": []
+    },
+    "この人が誰をどう呼ぶか": []
+   }
+  },
+  "Chami(分身)": {
+   "所属部門": null,
+   "設定所在": {
+    "原典_characterfile": null,
+    "口調ルール": null,
+    "呼称ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
+    "アイコン差分": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
+    "スプライト": null,
+    "文脈": null
+   },
+   "口調": null,
+   "アイコン": {
+    "枚数": 1,
+    "url": [
+     "https://go5-sync.trustsignalbot.workers.dev/img/bb4f1c8197c84d3aa9f212acb198305b590dfa1b21f2cf56d20cbcf41227cc32"
     ]
    },
    "呼称": {
