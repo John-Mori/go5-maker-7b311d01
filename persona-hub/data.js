@@ -12,9 +12,9 @@ window.PERSONA_HUB_DATA = {
   "_source_fingerprint": {
    "口調": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
-    "sha1": "f5eabb38e5831580d1feb656c92f8cc78f29c0b6",
-    "bytes": 75031,
-    "mtime": 1797636641.317
+    "sha1": "49d4d478c2736085ec42788f377ed36dfc17a4d0",
+    "bytes": 76197,
+    "mtime": 1797957957.6
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
@@ -24,9 +24,9 @@ window.PERSONA_HUB_DATA = {
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
-    "sha1": "9cfc0923ea2172e5979f7f30e142c28080d1e3ef",
-    "bytes": 23371,
-    "mtime": 1797636210.977
+    "sha1": "ebe7d10768ab75ec85268dafc012f7373df68e17",
+    "bytes": 23522,
+    "mtime": 1797957957.598
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
