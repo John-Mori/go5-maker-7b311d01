@@ -18,9 +18,9 @@ window.PERSONA_HUB_DATA = {
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
-    "sha1": "7464c7d9c1b9cd27da0e92c48baa7eaa440810b3",
-    "bytes": 164439,
-    "mtime": 1798065202.36
+    "sha1": "f4763cf50863d9345e7b53eece7b9eca8f4c2bdd",
+    "bytes": 164521,
+    "mtime": 1798067716.675
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
@@ -30,9 +30,9 @@ window.PERSONA_HUB_DATA = {
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
-    "sha1": "a9cdd4aa227e8c7801720674ec5c80496ff70731",
-    "bytes": 13529,
-    "mtime": 1798065202.357
+    "sha1": "47eeb9a809f658b8e931a889f5458ca60eef9f8d",
+    "bytes": 13724,
+    "mtime": 1798067716.674
    }
   },
   "_count": 44
@@ -1405,7 +1405,7 @@ window.PERSONA_HUB_DATA = {
    }
   },
   "キタサンブラック": {
-   "所属部門": "配置未指定・役職=PCMの解説(加入=hr-context msg 1585419823750447215・2026-12-24 Chami・未配線)",
+   "所属部門": "過去の部屋(past-room)+夢と回復の部屋(dream-care)・役職=PCMの解説/困りごと相談の最初の受付/人の良い所を伝える紹介役・愛称=キタちゃん(加入=hr-context msg 1585419823750447215・配置と役割=msg 1585434944400920687・2026-12-24 Chami・配線は依頼中)",
    "設定所在": {
     "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\kitasan-black.md",
     "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
@@ -1445,7 +1445,7 @@ window.PERSONA_HUB_DATA = {
        "トレーナー",
        "Chami"
       ],
-      "note": "ウマ娘のキタサンブラックはChamiを『ちゃみ』と呼ぶ=作品キャラの既定(加入=Chami 2026-12-24 hr-context msg 1585419823750447215)。原典のトレーナー呼び『トレーナーさん』はChami未指定=使わない。characterfile=kitasan-black.md"
+      "note": "ウマ娘のキタサンブラックはChamiを『ちゃみ』と呼ぶ=作品キャラの既定(加入=Chami 2026-12-24 hr-context msg 1585419823750447215)。原典のトレーナー呼び『トレーナーさん』はChami未指定=使わない。本人の愛称=『キタちゃん』(Chami 2026-12-24 msg 1585435314313367787)。characterfile=kitasan-black.md"
      },
      "自分を対象にした個別ルール": []
     },
