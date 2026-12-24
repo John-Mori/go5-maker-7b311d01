@@ -24,9 +24,9 @@ window.PERSONA_HUB_DATA = {
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
-    "sha1": "ebe7d10768ab75ec85268dafc012f7373df68e17",
-    "bytes": 23522,
-    "mtime": 1797957957.598
+    "sha1": "f4ffc2b351bdeaddadc2380c59dda0b69e6e9793",
+    "bytes": 23802,
+    "mtime": 1798080824.155
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
@@ -1410,7 +1410,7 @@ window.PERSONA_HUB_DATA = {
     "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\kitasan-black.md",
     "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
     "呼称ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
-    "アイコン差分": null,
+    "アイコン差分": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
     "スプライト": null,
     "文脈": null
    },
@@ -1430,8 +1430,11 @@ window.PERSONA_HUB_DATA = {
     "_note": "2026-12-24 人事部門追加(Chami 2026-12-24 hr-context msg 1585419823750447215)。原典=ウマ娘・一人称あたし(A)・弾む です/ますっ。★plain_onlyにしない(です/ますが原典)。"
    },
    "アイコン": {
-    "枚数": 0,
-    "url": []
+    "枚数": 2,
+    "url": [
+     "https://go5-sync.trustsignalbot.workers.dev/img/1719e978b9f28f902f238136bf81bcb4b57c5f3129466e9910cf03df5b6004c9",
+     "https://go5-sync.trustsignalbot.workers.dev/img/1fd153669921b2ed22d83d69ac8639fed3d95f532af435d662a6eafb2904ddf6"
+    ]
    },
    "呼称": {
     "この人をどう呼ぶか": {
