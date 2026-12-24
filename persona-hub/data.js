@@ -24,9 +24,9 @@ window.PERSONA_HUB_DATA = {
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
-    "sha1": "f4ffc2b351bdeaddadc2380c59dda0b69e6e9793",
-    "bytes": 23802,
-    "mtime": 1798080824.155
+    "sha1": "aecdbeeb8fbc60bffee7001b5149707b9a7a8f16",
+    "bytes": 24044,
+    "mtime": 1798080885.689
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
@@ -1430,10 +1430,12 @@ window.PERSONA_HUB_DATA = {
     "_note": "2026-12-24 人事部門追加(Chami 2026-12-24 hr-context msg 1585419823750447215)。原典=ウマ娘・一人称あたし(A)・弾む です/ますっ。★plain_onlyにしない(です/ますが原典)。"
    },
    "アイコン": {
-    "枚数": 2,
+    "枚数": 4,
     "url": [
      "https://go5-sync.trustsignalbot.workers.dev/img/1719e978b9f28f902f238136bf81bcb4b57c5f3129466e9910cf03df5b6004c9",
-     "https://go5-sync.trustsignalbot.workers.dev/img/1fd153669921b2ed22d83d69ac8639fed3d95f532af435d662a6eafb2904ddf6"
+     "https://go5-sync.trustsignalbot.workers.dev/img/1fd153669921b2ed22d83d69ac8639fed3d95f532af435d662a6eafb2904ddf6",
+     "https://go5-sync.trustsignalbot.workers.dev/img/5cb8f35a72dc4a748484422fa6b4db7a1f7a8aebfd1615777872862296b6e844",
+     "https://go5-sync.trustsignalbot.workers.dev/img/c478402f6279ee429566d3809b2f0cfe8f3253803a2c2538dc5eb16e6adf3ab4"
     ]
    },
    "呼称": {
