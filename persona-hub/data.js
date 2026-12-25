@@ -30,9 +30,9 @@ window.PERSONA_HUB_DATA = {
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
-    "sha1": "d8438e464f5f7547b747161e414d580ff4007637",
-    "bytes": 13873,
-    "mtime": 1798145332.702
+    "sha1": "76891f8747538bc1fa6e00264185b51d655bc3b6",
+    "bytes": 13865,
+    "mtime": 1798225469.512
    }
   },
   "_count": 44
@@ -1405,7 +1405,7 @@ window.PERSONA_HUB_DATA = {
    }
   },
   "キタサンブラック": {
-   "所属部門": "過去の部屋(past-room)+夢と回復の部屋(dream-care)+なんでもコンテキスト部屋(chami-context)・役職=PCMの解説/困りごと相談の最初の受付/人の良い所を伝える紹介役・愛称=キタちゃん(加入=hr-context msg 1585419823750447215・配置と役割=msg 1585434944400920687・2026-12-24 Chami・配線済み。なんでもコンテキスト部屋=msg 1585759202968739883・2026-12-25 Chami・配線は依頼中)",
+   "所属部門": "過去の部屋(past-room)+夢と回復の部屋(dream-care)+なんでもコンテキスト部屋(chami-context)・役職=PCMの解説/困りごと相談の最初の受付/人の良い所を伝える紹介役・愛称=キタちゃん(加入=hr-context msg 1585419823750447215・配置と役割=msg 1585434944400920687・2026-12-24 Chami。なんでもコンテキスト部屋=msg 1585759202968739883・2026-12-25 Chami・3部屋とも配線済み)",
    "設定所在": {
     "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\kitasan-black.md",
     "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
