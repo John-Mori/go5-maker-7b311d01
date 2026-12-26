@@ -18,9 +18,9 @@ window.PERSONA_HUB_DATA = {
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
-    "sha1": "f4763cf50863d9345e7b53eece7b9eca8f4c2bdd",
-    "bytes": 164521,
-    "mtime": 1798067716.675
+    "sha1": "2ceb38b61b844e972e4b23c631f1262b00da1ab4",
+    "bytes": 165021,
+    "mtime": 1798254118.567
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
