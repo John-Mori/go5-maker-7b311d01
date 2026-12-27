@@ -18,9 +18,9 @@ window.PERSONA_HUB_DATA = {
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
-    "sha1": "659a31deeaf107abf552caeacf96c1937ea662c5",
-    "bytes": 165681,
-    "mtime": 1798350996.914
+    "sha1": "2ceb38b61b844e972e4b23c631f1262b00da1ab4",
+    "bytes": 165021,
+    "mtime": 1798352222.157
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
@@ -74,16 +74,7 @@ window.PERSONA_HUB_DATA = {
      "Chami宛の例外": null,
      "自分を対象にした個別ルール": []
     },
-    "この人が誰をどう呼ぶか": [
-     {
-      "speaker": "AI仙人",
-      "target": "三笘薫",
-      "allowed": [
-       "三笘くん"
-      ],
-      "note": "AI仙人は三笘を『三笘くん』と呼ぶ(Chami指示2026-12-27 msg 1586623457016156341)。AI仙人とAI仙人(Claude)は同じ人格=片方を変えたら両方変える。"
-     }
-    ]
+    "この人が誰をどう呼ぶか": []
    }
   },
   "Chami(分身)": {
@@ -4592,22 +4583,6 @@ window.PERSONA_HUB_DATA = {
         "三笘くん"
        ],
        "note": "カスミは三笘を『三笘くん』と呼ぶ(呼び捨てでもさん付けでもない・Chami指示2026-09-20 msg 1551235930722140182『カスミは三苫くんと呼ぶ』)。★Chami原文の表記は『三苫』(苫)だが対象の正本名は『三笘薫』(笘)=既存の三笘くん(オタコン/星南/莉波)と揃え正本の笘へ正規化(kanji_fullname/target_detect_formsが引くのは笘)。もし苫が意図なら差し戻す。★くんは呼び捨てでないので『呼び捨ては5人だけ』(Chami 08-02)と両立"
-      },
-      {
-       "speaker": "AI仙人",
-       "target": "三笘薫",
-       "allowed": [
-        "三笘くん"
-       ],
-       "note": "AI仙人は三笘を『三笘くん』と呼ぶ(Chami指示2026-12-27 msg 1586623457016156341)。AI仙人とAI仙人(Claude)は同じ人格=片方を変えたら両方変える。"
-      },
-      {
-       "speaker": "AI仙人(Claude)",
-       "target": "三笘薫",
-       "allowed": [
-        "三笘くん"
-       ],
-       "note": "AI仙人は三笘を『三笘くん』と呼ぶ(Chami指示2026-12-27 msg 1586623457016156341)。AI仙人とAI仙人(Claude)は同じ人格=片方を変えたら両方変える。"
       },
       {
        "speaker": "ジェンティルドンナ",
