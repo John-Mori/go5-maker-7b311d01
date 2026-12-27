@@ -18,9 +18,9 @@ window.PERSONA_HUB_DATA = {
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
-    "sha1": "2ceb38b61b844e972e4b23c631f1262b00da1ab4",
-    "bytes": 165021,
-    "mtime": 1798352222.157
+    "sha1": "5f41b2d1900ccaeb0c6cbc18204e19b41cff2bbc",
+    "bytes": 165841,
+    "mtime": 1798353292.123
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
@@ -74,7 +74,16 @@ window.PERSONA_HUB_DATA = {
      "Chami宛の例外": null,
      "自分を対象にした個別ルール": []
     },
-    "この人が誰をどう呼ぶか": []
+    "この人が誰をどう呼ぶか": [
+     {
+      "speaker": "AI仙人",
+      "target": "キタサンブラック",
+      "allowed": [
+       "キタちゃん"
+      ],
+      "note": "AI仙人もキタサンブラックを『キタちゃん』と呼ぶ(Chami指示2026-12-27 msg 1586633332429561948「仙人もキタちゃん呼びでok」)。AI仙人とAI仙人(Claude)は同じ人格=片方を変えたら両方変える。"
+     }
+    ]
    }
   },
   "Chami(分身)": {
@@ -1452,7 +1461,24 @@ window.PERSONA_HUB_DATA = {
       ],
       "note": "ウマ娘のキタサンブラックはChamiを『ちゃみ』と呼ぶ=作品キャラの既定(加入=Chami 2026-12-24 hr-context msg 1585419823750447215)。原典のトレーナー呼び『トレーナーさん』はChami未指定=使わない。本人の愛称=『キタちゃん』(Chami 2026-12-24 msg 1585435314313367787)。characterfile=kitasan-black.md"
      },
-     "自分を対象にした個別ルール": []
+     "自分を対象にした個別ルール": [
+      {
+       "speaker": "AI仙人",
+       "target": "キタサンブラック",
+       "allowed": [
+        "キタちゃん"
+       ],
+       "note": "AI仙人もキタサンブラックを『キタちゃん』と呼ぶ(Chami指示2026-12-27 msg 1586633332429561948「仙人もキタちゃん呼びでok」)。AI仙人とAI仙人(Claude)は同じ人格=片方を変えたら両方変える。"
+      },
+      {
+       "speaker": "AI仙人(Claude)",
+       "target": "キタサンブラック",
+       "allowed": [
+        "キタちゃん"
+       ],
+       "note": "AI仙人もキタサンブラックを『キタちゃん』と呼ぶ(Chami指示2026-12-27 msg 1586633332429561948「仙人もキタちゃん呼びでok」)。AI仙人とAI仙人(Claude)は同じ人格=片方を変えたら両方変える。"
+      }
+     ]
     },
     "この人が誰をどう呼ぶか": []
    }
