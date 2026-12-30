@@ -30,9 +30,9 @@ window.PERSONA_HUB_DATA = {
    },
    "原典": {
     "path": "..\\00_AI-HQ\\departments\\hr\\characters\\ROSTER.md",
-    "sha1": "76891f8747538bc1fa6e00264185b51d655bc3b6",
-    "bytes": 13865,
-    "mtime": 1798225469.512
+    "sha1": "24aa5b83d83d2be5c40114c33ff3786d7d4ac08f",
+    "bytes": 14004,
+    "mtime": 1798670434.008
    }
   },
   "_count": 44
@@ -5391,7 +5391,7 @@ window.PERSONA_HUB_DATA = {
    }
   },
   "神崎莉央": {
-   "所属部門": "finance-private(出費プライベート)・役職未指定(加入=hr-context msg 1574100518068818096・2026-11-23 Chami ファイナンス研究室 msg 1574108881834086622・配線済み=研究室HQ)",
+   "所属部門": "finance-private(出費プライベート)/ idol-dance(振付＆dance・兼任・Chami 2026-12-31 アイドル研究室 msg 1587954575174930624・配線済み=イージス研究室)・役職未指定(加入=hr-context msg 1574100518068818096・2026-11-23 Chami ファイナンス研究室 msg 1574108881834086622・配線済み=研究室HQ)",
    "設定所在": {
     "原典_characterfile": "..\\00_AI-HQ\\departments\\hr\\characters\\kanzaki-rio.md",
     "口調ルール": "..\\00_AI-HQ\\departments\\hr\\personas\\口調ルール.json",
