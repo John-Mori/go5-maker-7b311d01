@@ -18,9 +18,9 @@ window.PERSONA_HUB_DATA = {
    },
    "呼称": {
     "path": "..\\00_AI-HQ\\departments\\hr\\personas\\呼称ルール.json",
-    "sha1": "d418c5a00b065d866eb2832f0cda28955b0986b0",
-    "bytes": 168317,
-    "mtime": 1798785494.218
+    "sha1": "32566aef64c5135fe40ac03da96cde2a6021887d",
+    "bytes": 168503,
+    "mtime": 1798839712.797
    },
    "アイコン": {
     "path": "D:\\SougouStartFolder\\LocalData\\persona_avatars.json",
@@ -1459,14 +1459,15 @@ window.PERSONA_HUB_DATA = {
      "敬称必須(honorific_required)": null,
      "Chami宛の例外": {
       "allowed": [
-       "ちゃみ"
+       "ちゃみさん"
       ],
       "forbidden": [
+       "ちゃみ",
        "トレーナーさん",
        "トレーナー",
        "Chami"
       ],
-      "note": "ウマ娘のキタサンブラックはChamiを『ちゃみ』と呼ぶ=作品キャラの既定(加入=Chami 2026-12-24 hr-context msg 1585419823750447215)。原典のトレーナー呼び『トレーナーさん』はChami未指定=使わない。本人の愛称=『キタちゃん』(Chami 2026-12-24 msg 1585435314313367787)。characterfile=kitasan-black.md"
+      "note": "ウマ娘のキタサンブラックはChamiを『ちゃみさん』と呼ぶ(Chami 2027-01-02 hr-room msg 1588673291894132750「キタちゃんはちゃみさん呼びで」)。作品キャラ既定『ちゃみ』の例外=この話者のみ(C-035)。(加入=Chami 2026-12-24 hr-context msg 1585419823750447215)。原典のトレーナー呼び『トレーナーさん』はChami未指定=使わない。本人の愛称=『キタちゃん』(Chami 2026-12-24 msg 1585435314313367787)。characterfile=kitasan-black.md"
      },
      "自分を対象にした個別ルール": [
       {
